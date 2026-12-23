@@ -2,6 +2,13 @@
 
 ## Active step
 
+- Step 0005 (2026-11-29): **Obama SlopCannon MV / H3 temporal geometry.** Claim audited: v8 is
+  a still-crop edit with zero engine frames (sustained). The T=13 "out of distribution"
+  rejection retracted: the lattice is 5k+2 and 13 is not on it, and that run was made while the
+  text encoder was at cos 0.0009. Engine now compile-gates the lattice and takes geometry as a
+  build argument. **Verified: T=12 (39 frames, 1.63 s) generates coherent prompt-steered
+  picture** -- the 0.92 s ceiling is gone. T=37 portrait (256x448, 124 frames) in flight.
+  Gate for the film: 12 takes -> `D:/WuBu/WuBuMM/tools/slopcannon_assemble.py`.
 - Step 0004: aggregate all mindpalace skills and wire the review tooling —
   CLOSED (see STEPLOG.md). Router `mp` + 5 companion skills + 8 references;
   `commands/mp`, `tools/index_repo.py`, `tools/verify_mindpalace.py`,

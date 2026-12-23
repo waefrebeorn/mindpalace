@@ -1,15 +1,15 @@
 # Mind Palace Index
 
 Files: 287
-Bytes: 1347601
+Bytes: 1351207
 
 - `DEVILS_ADVOCATE.md` [48168417214c]
-- `INDEX.md` [125d4ad5e40a]
+- `INDEX.md` [20f966aacf0d]
 - `PRESTIGE.md` [05372b62fa2b]
 - `README.md` [f31c2f8edd40]
 - `ROADMAP.md` [9ff7abb8c13b]
-- `STEPLOG.md` [7e62d1c07b38]
-- `slate.md` [b88966fd9321]
+- `STEPLOG.md` [3d4ab228a3c1]
+- `slate.md` [38bc37076e13]
 - `commands/mp` [c80c057c1dd9]
 - `docs/devil-advocate.md` [947496a82451]
 - `docs/mind-palace.md` [cab5ebdcb71b]
